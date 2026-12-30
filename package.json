@@ -29,5 +29,10 @@
     "eslint-plugin-react-refresh": "^0.4.19",
     "globals": "^16.0.0",
     "vite": "^6.3.5"
+  },
+  "homepage": "https://glacia-ice-cream.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/afrozbadra1234-temp/glacia-ice-cream.git"
   }
 }

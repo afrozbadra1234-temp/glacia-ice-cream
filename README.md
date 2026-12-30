@@ -2,6 +2,10 @@
 
 A modern, animated ice cream landing page built with React and Vite. Glacia showcases a premium dessert brand experience with smooth scroll, motion effects, and a responsive layout.
 
+## Live Demo
+
+🔗 **[https://glacia-ice-cream.vercel.app](https://glacia-ice-cream.vercel.app)**
+
 ## Overview
 
 Glacia is a single-page frontend website designed for an ice cream brand. It includes a hero section with GSAP animations, flavor highlights, testimonials, and a contact section.
@@ -90,7 +94,9 @@ The production-ready files will be generated in the `dist/` directory.
 
 ## Deployment
 
-You can deploy the `dist/` folder to any static hosting provider, such as:
+**Live site:** [https://glacia-ice-cream.vercel.app](https://glacia-ice-cream.vercel.app)
+
+This project is deployed on [Vercel](https://vercel.com). You can also deploy the `dist/` folder to any static hosting provider, such as:
 
 - Vercel
 - Netlify
